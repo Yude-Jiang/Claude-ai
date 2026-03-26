@@ -1,0 +1,7 @@
+{
+  "name": "superpowers",
+  "version": "1.0.0",
+  "description": "Superpowered development skills: deep code review, smart commits, systematic debugging, and safe refactoring.",
+  "author": {"name": "claude-plugins-official"},
+  "license": "MIT"
+}

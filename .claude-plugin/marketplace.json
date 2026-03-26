@@ -1,0 +1,11 @@
+{
+  "name": "claude-ai",
+  "metadata": {"description": "Official plugins for Claude Code."},
+"owner": {"name": "claude-plugins-official"},
+  "plugins": [
+    {
+      "name": "superpowers",
+      "source": "./plugins/superpowers/"
+    }
+  ]
+}
